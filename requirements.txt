@@ -1,0 +1,14 @@
+# Core ML runtime
+torch>=1.13.0
+# Parquet support for metadata saving/loading
+pyarrow
+flask>=2.0
+streamlit>=1.0
+pandas
+numpy
+sentence-transformers>=2.0
+faiss-cpu
+transformers>=4.0
+requests
+
+
